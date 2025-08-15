@@ -1,0 +1,37 @@
+[
+  {
+    "name": "John Smith",
+    "address": "123 Maple St, Toronto, ON",
+    "investment": 150000,
+    "lat": 43.653225,
+    "lng": -79.383186
+  },
+  {
+    "name": "Jane Doe",
+    "address": "456 Oak Ave, Mississauga, ON",
+    "investment": 80000,
+    "lat": 43.589045,
+    "lng": -79.64412
+  },
+  {
+    "name": "Michael Johnson",
+    "address": "789 Pine Rd, Hamilton, ON",
+    "investment": 250000,
+    "lat": 43.255721,
+    "lng": -79.871102
+  },
+  {
+    "name": "Emily Chen",
+    "address": "321 Birch Blvd, Ottawa, ON",
+    "investment": 95000,
+    "lat": 45.42153,
+    "lng": -75.697193
+  },
+  {
+    "name": "David Patel",
+    "address": "654 Cedar Ln, London, ON",
+    "investment": 50000,
+    "lat": 42.984923,
+    "lng": -81.245277
+  }
+]
